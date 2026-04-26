@@ -40,7 +40,7 @@
 
     <distributionManagement>
         <repository>
-            <id>ps-repo</id>
+            <id>astralbe-repository</id>
             <url>http://repo.astralbe.net/releases</url>
         </repository>
     </distributionManagement>
